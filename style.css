@@ -1,0 +1,32 @@
+.navbar{
+   
+    background-color: blue;
+    justify-content: space-around;
+     display: flex;
+   
+    align-items: center;
+
+}
+a{
+    color: white;
+    gap: 20px;
+}
+@media (min-width:320px) and (max-width:374px){
+    .navbar{
+        background-color: green;
+        gap: 20px;
+    }
+
+    
+}
+@media screen {
+    .navbar{
+        background-color: yellow;
+    }
+    
+}
+@media print{
+    .navbar{
+        background-color: orange;
+    }
+}
